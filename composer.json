@@ -1,0 +1,20 @@
+{
+    "name": "alphavel/view",
+    "description": "Blade-like template engine with compilation cache",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "alphavel/alphavel": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Alphavel\\View\\": "src/"
+        }
+    },
+    "extra": {
+        "alphavel": {
+            "providers": ["Alphavel\\View\\ViewServiceProvider"]
+        }
+    }
+}
